@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vercel/
+coverage/
+.env
+.env.local
+.opencode/node_modules/
+.memoteca/memories/session/

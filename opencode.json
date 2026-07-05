@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "references": {
+    "agents": {
+      "path": ".memoteca/agents",
+      "description": "Agentes customizados"
+    },
+    "skills": {
+      "path": ".memoteca/skills",
+      "description": "Skills e workflows"
+    },
+    "rules": {
+      "path": ".memoteca/rules",
+      "description": "Regras e convenções"
+    },
+    "memories": {
+      "path": ".memoteca/memories",
+      "description": "Memórias persistentes"
+    },
+    "tasks": {
+      "path": ".memoteca/tasks",
+      "description": "Templates de tarefas"
+    },
+    "projects": {
+      "path": ".memoteca/projects",
+      "description": "Projetos"
+    },
+    "wiki": {
+      "path": ".memoteca/wiki",
+      "description": "Base de conhecimento"
+    }
+  },
+  "instructions": [
+    ".memoteca/rules/**/*.md"
+  ]
+}
